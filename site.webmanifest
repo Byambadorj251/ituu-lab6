@@ -1,0 +1,18 @@
+{
+  "name": "Монгол мэдээ | Улс төр, Нийгэм, Видео мэдээ",
+  "short_name": "Монгол мэдээ",
+  "start_url": "/lab6/",
+  "display": "standalone",
+  "background_color": "#f3f0eb",
+  "theme_color": "#cb1f25",
+  "lang": "mn",
+  "description": "Монгол мэдээний responsive портал: улс төр, нийгэм, видео мэдээ, орон нутгийн шинэ мэдээлэл.",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
